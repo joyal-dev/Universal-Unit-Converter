@@ -1,0 +1,201 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #080808, #0d0d0d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: linear-gradient(135deg, #747373, #ffffff);
+  padding: 25px;
+  width: 360px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: none;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#result {
+  background: #f0f0f0;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Small Mobiles (320px - 480px) */
+@media (max-width: 480px) {
+  .container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 30px;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: auto;
+    background-clip: padding-box;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 17px;
+  }
+
+  input, select, button {
+    padding: 9px;
+    font-size: 15px;
+  }
+
+  .row {
+    gap: 8px;
+  }
+}
+
+/* Large Mobiles (480px - 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 25px;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: auto;
+    background-clip: padding-box;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  input, select, button {
+    padding: 10px;
+    font-size: 16px;
+  }
+}
+
+/* Tablets (768px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    width: 80%;
+    max-width: 480px;
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, select, button {
+    padding: 10px;
+    font-size: 16px;
+  }
+}
+
+/* Laptops (1024px - 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .container {
+    width: 75%;
+    max-width: 500px;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, select, button {
+    padding: 11px;
+    font-size: 16px;
+  }
+}
+
+/* Desktops (1440px - 1920px) */
+@media (min-width: 1441px) and (max-width: 1920px) {
+  .container {
+    width: 70%;
+    max-width: 550px;
+    padding: 30px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  input, select, button {
+    padding: 12px;
+    font-size: 17px;
+  }
+}
+
+/* Large Screens (1920px+) */
+@media (min-width: 1921px) {
+  .container {
+    width: 65%;
+    max-width: 600px;
+    padding: 35px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  input, select, button {
+    padding: 13px;
+    font-size: 18px;
+  }
+}
